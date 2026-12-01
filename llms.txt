@@ -36,7 +36,7 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 - Gibt es eine Checkliste für die Fahrzeugkontrolle im Fuhrpark? Ja, für die UVV-Prüfung bringt KfzDex 10 Prüfpunkte nach DGUV Vorschrift 70 mit, von Bremsen bis Warndreieck; Mängel landen im PDF-Protokoll.
 - Wer darf die UVV-Prüfung durchführen? Ein Sachkundiger bzw. eine befähigte Person — typischerweise Kfz-Meister, Kfz-Techniker oder eine Fachwerkstatt. KfzDex führt durch die Checkliste und dokumentiert das Ergebnis.
 - Wie oft muss der Führerschein kontrolliert werden? Das Gesetz nennt keine feste Frist; üblich ist eine Kontrolle bei Fahrzeugüberlassung und danach zweimal jährlich. Vorgelegt wird das Original, eine Kopie im Personalordner reicht nicht.
-- Zahle ich pro Fahrzeug? Nein. Pro kostet einen festen Preis für den ganzen Betrieb — egal ob 3 oder 30 Fahrzeuge. Große Fuhrpark-Anbieter rechnen dagegen oft 10 bis 20 € pro Fahrzeug und Monat ab.
+- Zahle ich pro Fahrzeug? Nein. Pro kostet einen festen Preis für den ganzen Betrieb — egal ob 3 oder 30 Fahrzeuge.
 - Wo liegen meine Daten? In einem Rechenzentrum in der EU-Region. Fotos vom Führerschein bleiben auf deinem Gerät. Details in der Datenschutzerklärung.
 - Alle Antworten: https://kfzdex.dexware.app/#faq
 
