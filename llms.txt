@@ -50,6 +50,10 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 - [Google Play](https://play.google.com/store/apps/details?id=com.kfzdex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [UVV-Prüfung Checkliste: Protokoll gratis online](https://kfzdex.dexware.app/uvv-pruefprotokoll-online.html): UVV-Checkliste für Firmenwagen gratis online ausfüllen: 10 Prüfpunkte nach DGUV Vorschrift 70, Mängel, nächste Prüfung, als PDF. Ohne Konto.
+
 ## Ratgeber
 
 - [Führerscheinkontrolle: Pflicht und Intervall](https://kfzdex.dexware.app/ratgeber-fuehrerscheinkontrolle.html): Führerscheinkontrolle im Fuhrpark: warum § 21 StVG den Halter verpflichtet, welches Intervall üblich ist, warum das Original zählt, was dokumentiert wird.
