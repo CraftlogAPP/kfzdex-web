@@ -52,7 +52,7 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 
 ## Gratis-Werkzeuge
 
-- [UVV-Prüfung Checkliste: Protokoll gratis online](https://kfzdex.dexware.app/uvv-pruefprotokoll-online.html): UVV-Checkliste für Firmenwagen gratis online ausfüllen: 10 Prüfpunkte nach DGUV Vorschrift 70, Mängel, nächste Prüfung, als PDF. Ohne Konto.
+- [UVV-Prüfung Checkliste: Protokoll gratis online](https://kfzdex.dexware.app/uvv-pruefprotokoll-online.html): UVV-Checkliste für Firmenwagen gratis online ausfüllen: 10 Prüfpunkte angelehnt an DGUV Vorschrift 70, Mängel, nächste Prüfung, als PDF. Ohne Konto.
 
 ## Ratgeber
 
