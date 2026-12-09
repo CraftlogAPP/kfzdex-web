@@ -7,7 +7,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 ## Was KfzDex macht
 
 - Fristen-Ampel und Erinnerungen: Überfällig, bald fällig oder erledigt, sortiert nach Dringlichkeit. Am Fälligkeitstag kommt eine Erinnerung, keine Frist rutscht mehr durch.
-- UVV-Prüfung und Führerscheinkontrolle: UVV in wenigen Minuten: 10 Prüfpunkte nach DGUV Vorschrift 70, von Bremsen bis Warndreieck. Führerschein per geführter Sichtprüfung, ein freiwilliges Foto bleibt nur auf dem Gerät. Intervall je Fahrer 3, 6 oder 12 Monate.
+- UVV-Prüfung und Führerscheinkontrolle: In wenigen Minuten dokumentiert: 10 Prüfpunkte angelehnt an DGUV Vorschrift 70, von Bremsen bis Warndreieck; den Umfang legt der Sachkundige fest. Führerschein per geführter Sichtprüfung, ein freiwilliges Foto bleibt nur auf dem Gerät. Intervall je Fahrer 3, 6 oder 12 Monate.
 - PDF-Nachweise fürs Team: Jede Prüfung als PDF-Protokoll mit Checkliste, Mängeln und Unterschriftszeilen. Per Einladungscode prüft der Meister in der Halle, das Büro exportiert die Nachweise. Am PC zeigt das Dexware-Dashboard Fahrzeuge, Fahrer und alle Fristen mit Ampel.
 
 ## Am PC im Dexware-Dashboard
@@ -33,7 +33,7 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 ## Kurz beantwortet
 
 - Ist die UVV-Prüfung dasselbe wie die HU? Nein. Die HU nach § 29 StVZO prüft die Verkehrssicherheit, bei Pkw in der Regel alle 24 Monate durch TÜV, DEKRA und Co. Die UVV-Prüfung nach DGUV Vorschrift 70 prüft den betriebssicheren Zustand, mindestens jährlich und durch einen Sachkundigen.
-- Gibt es eine Checkliste für die Fahrzeugkontrolle im Fuhrpark? Ja, für die UVV-Prüfung bringt KfzDex 10 Prüfpunkte nach DGUV Vorschrift 70 mit, von Bremsen bis Warndreieck; Mängel landen im PDF-Protokoll.
+- Gibt es eine Checkliste für die Fahrzeugkontrolle im Fuhrpark? Ja, für die UVV-Prüfung bringt KfzDex 10 Prüfpunkte angelehnt an DGUV Vorschrift 70 mit (den Prüfumfang legt der Sachkundige fest, DGUV Grundsatz 314-003), von Bremsen bis Warndreieck; Mängel landen im PDF-Protokoll.
 - Wer darf die UVV-Prüfung durchführen? Ein Sachkundiger bzw. eine befähigte Person — typischerweise Kfz-Meister, Kfz-Techniker oder eine Fachwerkstatt. KfzDex führt durch die Checkliste und dokumentiert das Ergebnis.
 - Wie oft muss der Führerschein kontrolliert werden? Das Gesetz nennt keine feste Frist; üblich ist eine Kontrolle bei Fahrzeugüberlassung und danach zweimal jährlich. Vorgelegt wird das Original, eine Kopie im Personalordner reicht nicht.
 - Zahle ich pro Fahrzeug? Nein. Pro kostet einen festen Preis für den ganzen Betrieb — egal ob 3 oder 30 Fahrzeuge.
