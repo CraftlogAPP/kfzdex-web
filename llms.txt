@@ -6,7 +6,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 
 ## Was KfzDex macht
 
-- Fristen-Ampel und Erinnerungen: Überfällig, bald fällig oder erledigt, sortiert nach Dringlichkeit. Am Fälligkeitstag kommt eine Erinnerung, keine Frist rutscht mehr durch.
+- Fristen-Ampel und Erinnerungen: Überfällig, bald fällig oder erledigt, sortiert nach Dringlichkeit. Auf Wunsch kommt 14 Tage vorher und am Fälligkeitstag eine Erinnerung.
 - UVV-Prüfung und Führerscheinkontrolle: In wenigen Minuten dokumentiert: 10 Prüfpunkte angelehnt an DGUV Vorschrift 70, von Bremsen bis Warndreieck; den Umfang legt der Sachkundige fest. Führerschein per geführter Sichtprüfung. Ein Foto ist freiwillig, es wird nur auf dem Gerät gespeichert und steht in deinem PDF. Intervall je Fahrer 3, 6 oder 12 Monate.
 - PDF-Nachweise fürs Team: Jede Prüfung als PDF-Protokoll mit Checkliste, Mängeln und Unterschriftszeilen. Per Einladungscode prüft der Meister in der Halle, das Büro exportiert die Nachweise. Am PC zeigt das Dexware-Dashboard Fahrzeuge, Fahrer und alle Fristen mit Ampel.
 
@@ -17,12 +17,12 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 - UVV und Führerschein: Fällige UVV-Prüfungen und Führerscheinkontrollen in zwei Listen, mit Ampel und Fuhrpark-Gesundheit.
 - Historie je Fahrzeug und Fahrer: Jede UVV-Prüfung mit Checkliste, Ergebnis und Mängeln, jede Führerscheinkontrolle mit Datum und Prüfer.
 - Excel rein und raus: Fahrzeuge und Fahrer aus einer Liste einlesen, den ganzen Fuhrpark mit Fristen als Excel-Datei.
-- Team per Einladungscode: Code ansehen und erneuern, Mitglieder mit Rolle sehen. Das Team gehört zu Pro.
+- Team per Einladungscode: Code ansehen und erneuern, Mitglieder mit Rolle sehen. Bis 20 Mitarbeiter gratis.
 
 ## Preise
 
-- Gratis (zum Ausprobieren und für Kleinstbetriebe): 1 Fahrzeug, 2 Fahrer; UVV-Checkliste & Führerscheinkontrolle; Fristen-Ampel & Erinnerungen; PDF-Nachweise & Historie
-- Pro: 9,99 € im Monat oder 79,99 € im Jahr. Enthält: Unbegrenzt Fahrzeuge & Fahrer; Team mit bis zu 20 Mitarbeitern; Alles aus Free; Ein Preis — egal wie groß der Fuhrpark
+- Gratis (zum Ausprobieren und für Kleinstbetriebe): 1 Fahrzeug, 2 Fahrer; UVV-Checkliste & Führerscheinkontrolle; Fristen-Ampel & Erinnerungen; PDF-Nachweise & Historie; Team mit bis zu 20 Mitarbeitern
+- Pro: 9,99 € im Monat oder 79,99 € im Jahr. Enthält: Unbegrenzt Fahrzeuge & Fahrer; Eigenes Logo im PDF; Alles aus Free; Ein Preis — egal wie groß der Fuhrpark
 - Stufen nach Teamgröße (ein Abo pro Betrieb, Mitarbeiter treten per Team-Code bei und brauchen kein eigenes Abo):
   - Pro (bis 20 Mitarbeiter): 9,99 € im Monat · 79,99 € im Jahr
   - Team (bis 50 Mitarbeiter): 14,99 € im Monat · 119,99 € im Jahr
@@ -37,6 +37,7 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 - Wer darf die UVV-Prüfung durchführen? Ein Sachkundiger bzw. eine befähigte Person — typischerweise Kfz-Meister, Kfz-Techniker oder eine Fachwerkstatt. KfzDex führt durch die Checkliste und dokumentiert das Ergebnis.
 - Wie oft muss der Führerschein kontrolliert werden? Das Gesetz nennt keine feste Frist; üblich ist eine Kontrolle bei Fahrzeugüberlassung und danach zweimal jährlich. Vorgelegt wird das Original, eine Kopie im Personalordner reicht nicht.
 - Zahle ich pro Fahrzeug? Nein. Pro kostet einen festen Preis für den ganzen Betrieb — egal ob 3 oder 30 Fahrzeuge.
+- In welchen Sprachen gibt es KfzDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. In Deutschland und Österreich bleiben die PDF-Nachweise auf Deutsch.
 - Wo liegen meine Daten? In einem Rechenzentrum in der EU-Region. Fotos vom Führerschein werden nur auf deinem Gerät gespeichert und stehen im PDF, das du erstellst. Details in der Datenschutzerklärung.
 - Alle Antworten: https://kfzdex.dexware.app/#faq
 
