@@ -37,7 +37,7 @@ Was du in der App prüfst und kontrollierst, siehst du im Dexware-Dashboard am C
 - Wer darf die UVV-Prüfung durchführen? Ein Sachkundiger bzw. eine befähigte Person — typischerweise Kfz-Meister, Kfz-Techniker oder eine Fachwerkstatt. KfzDex führt durch die Checkliste und dokumentiert das Ergebnis.
 - Wie oft muss der Führerschein kontrolliert werden? Das Gesetz nennt keine feste Frist; üblich ist eine Kontrolle bei Fahrzeugüberlassung und danach zweimal jährlich. Vorgelegt wird das Original, eine Kopie im Personalordner reicht nicht.
 - Zahle ich pro Fahrzeug? Nein. Pro kostet einen festen Preis für den ganzen Betrieb — egal ob 3 oder 30 Fahrzeuge.
-- In welchen Sprachen gibt es KfzDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. In Deutschland und Österreich bleiben die PDF-Nachweise auf Deutsch.
+- In welchen Sprachen gibt es KfzDex? In 15 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch, Dänisch und Ukrainisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. In Deutschland und Österreich bleiben die PDF-Nachweise auf Deutsch.
 - Wo liegen meine Daten? In einem Rechenzentrum in der EU-Region. Fotos vom Führerschein werden nur auf deinem Gerät gespeichert und stehen im PDF, das du erstellst. Details in der Datenschutzerklärung.
 - Alle Antworten: https://kfzdex.dexware.app/#faq
 
